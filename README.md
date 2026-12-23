@@ -62,8 +62,6 @@ It provides a clean, responsive workspace with secure authentication, project an
 
 TaskFlow follows a separated frontend and backend structure.
 
-TaskFlow follows a separated frontend and backend structure.
-
 ```text
 TaskFlow/
 ├── client/
