@@ -1,111 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #17211d;
+  background: #f7f9f7;
+  color-scheme: light;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
+  --color-ink: #17211d;
+  --color-muted: #748078;
+  --color-border: #e4eae5;
+  --color-surface: #ffffff;
+  --color-page: #f7f9f7;
+  --color-primary: #216b4b;
+  --color-primary-hover: #19573c;
+  --color-danger: #b42332;
+  --color-danger-bg: #fff1f1;
+  --shadow-card: 0 24px 70px rgba(32, 54, 43, 0.1);
+  --color-sidebar: #ffffff;
+  --color-sidebar-active: #edf6ef;
+  --color-sidebar-hover: #f4f7f4;
+  --color-focus: rgba(52, 138, 98, 0.35);
+  --color-priority-high: #a52c39;
+  --color-priority-medium: #9a5a16;
+  --color-priority-low: #26714e;
+  --chart-todo: #87958d;
+  --chart-progress: #4a83d0;
+  --chart-review: #9568c6;
+  --chart-done: #319b68;
+  --chart-low: #55a778;
+  --chart-medium: #d99a37;
+  --chart-high: #d45e68;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
+:root[data-theme='dark'] {
+  color: #e7eee9;
+  background: #111a15;
+  color-scheme: dark;
 
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
+  --color-ink: #e7eee9;
+  --color-muted: #9caca2;
+  --color-border: #2b3b31;
+  --color-surface: #19251e;
+  --color-page: #111a15;
+  --color-primary: #76c093;
+  --color-primary-hover: #8bd1a6;
+  --color-danger: #ff9a9f;
+  --color-danger-bg: #382326;
+  --shadow-card: 0 24px 70px rgba(0, 0, 0, 0.24);
+  --color-sidebar: #151f19;
+  --color-sidebar-active: #243a2c;
+  --color-sidebar-hover: #1d2b22;
+  --color-focus: rgba(118, 192, 147, 0.38);
+  --color-priority-high: #ff9a9f;
+  --color-priority-medium: #e9b46b;
+  --color-priority-low: #82d3a1;
+  --chart-todo: #a0ada5;
+  --chart-progress: #73a9f0;
+  --chart-review: #bd91e7;
+  --chart-done: #70d39b;
+  --chart-low: #70d69a;
+  --chart-medium: #f0bf6f;
+  --chart-high: #fb8990;
 }
 
-body {
-  margin: 0;
-}
-
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
+* {
   box-sizing: border-box;
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
-}
-
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
-p {
+body {
+  min-width: 320px;
+  min-height: 100vh;
   margin: 0;
+  background: var(--color-page);
+  color: var(--color-ink);
 }
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
+button,
+input {
+  font: inherit;
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #ffffff;
+  background: #216b4b;
 }
