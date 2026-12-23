@@ -62,6 +62,8 @@ It provides a clean, responsive workspace with secure authentication, project an
 
 TaskFlow follows a separated frontend and backend structure.
 
+TaskFlow follows a separated frontend and backend structure.
+
 ```text
 TaskFlow/
 ├── client/
@@ -90,6 +92,17 @@ TaskFlow/
 │   ├── tests/
 │   │   └── api.test.js
 │   └── package.json
+│
+├── screenshots/
+│   ├── 01-dashboard-overview.png
+│   ├── 02-dashboard-analytics.png
+│   ├── 03-projects-overview.png
+│   ├── 04-tasks-overview.png
+│   ├── 05-tasks-details.png
+│   ├── 06-task-filters.png
+│   ├── 07-create-task.png
+│   ├── 08-settings.png
+│   └── 09-login.png
 │
 ├── .env.example
 ├── .gitignore
